@@ -1,0 +1,6 @@
+{
+  "name": "Nueva América",
+  "description": "Plataforma de seguimiento en tiempo real para la flota de transporte público Nueva América (Pasajeros, Choferes y Administrador).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
